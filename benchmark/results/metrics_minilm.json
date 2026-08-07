@@ -1,0 +1,124 @@
+{
+  "model": "minilm",
+  "accuracy": 0.6195,
+  "precision_weighted": 0.6176733069066384,
+  "recall_weighted": 0.6195,
+  "f1_weighted": 0.6134289455296761,
+  "precision_macro": 0.6176733069066382,
+  "recall_macro": 0.6194999999999999,
+  "f1_macro": 0.6134289455296762,
+  "train_seconds": 11.3543860912323,
+  "infer_seconds_per_doc": 0.0012369626760482789,
+  "test_samples": 2000,
+  "per_class_report": {
+    "letter": {
+      "precision": 0.6226415094339622,
+      "recall": 0.528,
+      "f1-score": 0.5714285714285714,
+      "support": 125.0
+    },
+    "form": {
+      "precision": 0.5061728395061729,
+      "recall": 0.656,
+      "f1-score": 0.5714285714285714,
+      "support": 125.0
+    },
+    "email": {
+      "precision": 0.831858407079646,
+      "recall": 0.752,
+      "f1-score": 0.7899159663865546,
+      "support": 125.0
+    },
+    "handwritten": {
+      "precision": 0.6335403726708074,
+      "recall": 0.816,
+      "f1-score": 0.7132867132867133,
+      "support": 125.0
+    },
+    "advertisement": {
+      "precision": 0.5232558139534884,
+      "recall": 0.36,
+      "f1-score": 0.4265402843601896,
+      "support": 125.0
+    },
+    "scientific_report": {
+      "precision": 0.6482758620689655,
+      "recall": 0.752,
+      "f1-score": 0.6962962962962963,
+      "support": 125.0
+    },
+    "scientific_publication": {
+      "precision": 0.5766423357664233,
+      "recall": 0.632,
+      "f1-score": 0.6030534351145038,
+      "support": 125.0
+    },
+    "specification": {
+      "precision": 0.4805194805194805,
+      "recall": 0.296,
+      "f1-score": 0.36633663366336633,
+      "support": 125.0
+    },
+    "file_folder": {
+      "precision": 0.4444444444444444,
+      "recall": 0.48,
+      "f1-score": 0.46153846153846156,
+      "support": 125.0
+    },
+    "news_article": {
+      "precision": 0.5985915492957746,
+      "recall": 0.68,
+      "f1-score": 0.6367041198501873,
+      "support": 125.0
+    },
+    "budget": {
+      "precision": 0.49038461538461536,
+      "recall": 0.408,
+      "f1-score": 0.44541484716157204,
+      "support": 125.0
+    },
+    "invoice": {
+      "precision": 0.7433628318584071,
+      "recall": 0.672,
+      "f1-score": 0.7058823529411765,
+      "support": 125.0
+    },
+    "presentation": {
+      "precision": 0.865546218487395,
+      "recall": 0.824,
+      "f1-score": 0.8442622950819673,
+      "support": 125.0
+    },
+    "questionnaire": {
+      "precision": 0.6875,
+      "recall": 0.792,
+      "f1-score": 0.7360594795539034,
+      "support": 125.0
+    },
+    "resume": {
+      "precision": 0.47619047619047616,
+      "recall": 0.48,
+      "f1-score": 0.47808764940239046,
+      "support": 125.0
+    },
+    "memo": {
+      "precision": 0.7538461538461538,
+      "recall": 0.784,
+      "f1-score": 0.7686274509803922,
+      "support": 125.0
+    },
+    "accuracy": 0.6195,
+    "macro avg": {
+      "precision": 0.6176733069066382,
+      "recall": 0.6194999999999999,
+      "f1-score": 0.6134289455296762,
+      "support": 2000.0
+    },
+    "weighted avg": {
+      "precision": 0.6176733069066384,
+      "recall": 0.6195,
+      "f1-score": 0.6134289455296761,
+      "support": 2000.0
+    }
+  }
+}

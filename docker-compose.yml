@@ -1,0 +1,49 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: docclassifier-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass123
+      MYSQL_DATABASE: doc_classifier
+      MYSQL_USER: docuser
+      MYSQL_PASSWORD: docpass123
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./backend/migrations/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
+    command: --default-authentication-plugin=mysql_native_password
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-prootpass123"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  backend:
+    build: ./backend
+    container_name: docclassifier-backend
+    restart: unless-stopped
+    ports:
+      - "8080:5000"
+    environment:
+      MYSQL_HOST: mysql
+      MYSQL_PORT: 3306
+      MYSQL_USER: docuser
+      MYSQL_PASSWORD: docpass123
+      MYSQL_DATABASE: doc_classifier
+      FLASK_SECRET_KEY: change-me-in-production-abc123
+      FLASK_DEBUG: 0
+    volumes:
+      - ./frontend:/frontend:ro
+      - backend_uploads:/app/uploads
+      - backend_models:/app/models
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+volumes:
+  mysql_data:
+  backend_uploads:
+  backend_models:
